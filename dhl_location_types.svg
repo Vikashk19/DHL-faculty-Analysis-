@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" style="font-family: Arial, Helvetica, sans-serif; background:#ffffff;">
+<rect width="720" height="232" rx="10" fill="#ffffff" stroke="#e4e6e9"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#141619">DHL U.S. Network by Location Type</text>
+<text x="24" y="50" font-size="12" fill="#525860">Drop Boxes account for 82.2% of the total U.S. network</text>
+<text x="183" y="88" font-size="12" fill="#141619" text-anchor="end">Drop Box</text>
+<rect x="195" y="76" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="76" width="440.0" height="18" rx="4" fill="#1a7360"/>
+<text x="643.0" y="89" font-size="12" font-weight="700" fill="#141619">19,776</text>
+<text x="183" y="122" font-size="12" fill="#141619" text-anchor="end">DHL Authorized Shipping Center</text>
+<rect x="195" y="110" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="110" width="86.4" height="18" rx="4" fill="#2f8572"/>
+<text x="289.4" y="123" font-size="12" font-weight="700" fill="#141619">3,885</text>
+<text x="183" y="156" font-size="12" fill="#141619" text-anchor="end">DHL Staffed Facility</text>
+<rect x="195" y="144" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="144" width="7.3" height="18" rx="4" fill="#2f8572"/>
+<text x="210.3" y="157" font-size="12" font-weight="700" fill="#141619">326</text>
+<text x="183" y="190" font-size="12" fill="#141619" text-anchor="end">Drop Off Facility</text>
+<rect x="195" y="178" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="178" width="2.0" height="18" rx="4" fill="#6ea89b"/>
+<text x="205.0" y="191" font-size="12" font-weight="700" fill="#141619">85</text>
+</svg>

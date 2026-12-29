@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" width="720" height="436" style="font-family: Arial, Helvetica, sans-serif; background:#ffffff;">
+<rect width="720" height="436" rx="10" fill="#ffffff" stroke="#e4e6e9"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#141619">Top 10 U.S. States by DHL Facility Count</text>
+<text x="24" y="50" font-size="12" fill="#525860">Source: DHL_Facilities data.csv (24,072 facilities across 51 states/territories)</text>
+<text x="183" y="88" font-size="12" fill="#141619" text-anchor="end">TX</text>
+<rect x="195" y="76" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="76" width="440.0" height="18" rx="4" fill="#1a7360"/>
+<text x="643.0" y="89" font-size="12" font-weight="700" fill="#141619">2,223</text>
+<text x="183" y="122" font-size="12" fill="#141619" text-anchor="end">FL</text>
+<rect x="195" y="110" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="110" width="415.9" height="18" rx="4" fill="#2f8572"/>
+<text x="618.9" y="123" font-size="12" font-weight="700" fill="#141619">2,101</text>
+<text x="183" y="156" font-size="12" fill="#141619" text-anchor="end">CA</text>
+<rect x="195" y="144" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="144" width="396.7" height="18" rx="4" fill="#2f8572"/>
+<text x="599.7" y="157" font-size="12" font-weight="700" fill="#141619">2,004</text>
+<text x="183" y="190" font-size="12" fill="#141619" text-anchor="end">IL</text>
+<rect x="195" y="178" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="178" width="264.4" height="18" rx="4" fill="#6ea89b"/>
+<text x="467.4" y="191" font-size="12" font-weight="700" fill="#141619">1,336</text>
+<text x="183" y="224" font-size="12" fill="#141619" text-anchor="end">OH</text>
+<rect x="195" y="212" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="212" width="249.4" height="18" rx="4" fill="#6ea89b"/>
+<text x="452.4" y="225" font-size="12" font-weight="700" fill="#141619">1,260</text>
+<text x="183" y="258" font-size="12" fill="#141619" text-anchor="end">PA</text>
+<rect x="195" y="246" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="246" width="213.2" height="18" rx="4" fill="#6ea89b"/>
+<text x="416.2" y="259" font-size="12" font-weight="700" fill="#141619">1,077</text>
+<text x="183" y="292" font-size="12" fill="#141619" text-anchor="end">NJ</text>
+<rect x="195" y="280" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="280" width="212.8" height="18" rx="4" fill="#6ea89b"/>
+<text x="415.8" y="293" font-size="12" font-weight="700" fill="#141619">1,075</text>
+<text x="183" y="326" font-size="12" fill="#141619" text-anchor="end">NY</text>
+<rect x="195" y="314" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="314" width="212.2" height="18" rx="4" fill="#6ea89b"/>
+<text x="415.2" y="327" font-size="12" font-weight="700" fill="#141619">1,072</text>
+<text x="183" y="360" font-size="12" fill="#141619" text-anchor="end">GA</text>
+<rect x="195" y="348" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="348" width="195.2" height="18" rx="4" fill="#6ea89b"/>
+<text x="398.2" y="361" font-size="12" font-weight="700" fill="#141619">986</text>
+<text x="183" y="394" font-size="12" fill="#141619" text-anchor="end">MI</text>
+<rect x="195" y="382" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="382" width="174.0" height="18" rx="4" fill="#6ea89b"/>
+<text x="377.0" y="395" font-size="12" font-weight="700" fill="#141619">879</text>
+</svg>
